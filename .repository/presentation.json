@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Desktop DNS propagation checker across public and authoritative resolvers.",
+  "icon": "icon.png"
+}
